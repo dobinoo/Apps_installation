@@ -1,0 +1,1 @@
+Personal preferred applications with configuration
