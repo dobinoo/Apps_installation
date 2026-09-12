@@ -25,6 +25,7 @@ while true; do
       ./pokeget.sh
       ./fortune.sh
       ./neofetch.sh
+      ./zed.sh
       echo "Full installation completed."
       ;;
     2)
@@ -32,6 +33,7 @@ while true; do
       echo "11) pokeget.sh - Pokeget application are pokemons in shell"
       echo "12) fortune.sh - Fortune application is random quotes in shell"
       echo "13) neofetch.sh - Neofetch application is for OS information"
+      echo "14) zed.sh - zed.sh - text editor / IDE"
       ;;
     3)
       echo "Exiting installer."
@@ -49,6 +51,10 @@ while true; do
       echo "Starting installation of neofetch ..."
       ./neofetch.sh
     ;;
+    14)
+     echo "Starting installation of zed ..."
+     ./zed.sh
+     ;;
     *)
       echo "Invalid option. Please choose again."
       ;;

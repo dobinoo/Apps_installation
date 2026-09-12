@@ -3,3 +3,4 @@ installation_script.sh - Installation script for all aplication
 pokeget.sh - Pokeget application are pokemons for the shell
 fortune.sh - Fortune application is random quotes for the shell
 neofetch.sh - Neofetch application is for OS information
+zed.sh - text editor / IDE
